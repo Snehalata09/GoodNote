@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045013355110",
+    "project_id": "onenote-2d2a9",
+    "storage_bucket": "onenote-2d2a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045013355110:android:9c085d6b110631104f6ba7",
+        "android_client_info": {
+          "package_name": "com.example.goodnote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-Cfdh9bILH6ptADqq8R-S0A35s8q1pgk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

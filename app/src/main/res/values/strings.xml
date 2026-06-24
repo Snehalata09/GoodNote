@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GoodNote</string>
+    <string name="add_new_note">Add New Note</string>
+    <string name="title_hint">Title</string>
+    <string name="description_hint">Description</string>
+    <string name="save_note">Save Note</string>
+    <string name="notes">Notes</string>
+    <string name="no_notes_yet">No notes here yet. Click the + to add one!</string>
+    <string name="add_note">Add Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="note_not_found">Note not created</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_title">Login to your account</string>
+    <string name="email_hint">Email or Name</string>
+    <string name="password_hint">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_today">Join GoodNote today</string>
+    <string name="name_hint">Full Name</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_btn">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="logout">Logout</string>
+    <string name="password_criteria_error">Password must contain letters, numbers, and special symbols</string>
+    <string name="share_app">Share App</string>
+    <string name="share_message">Check out GoodNote! Manage your notes easily: https://play.google.com/store/apps/details?id=com.example.goodnote</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="renew_password">Renew Password</string>
+    <string name="send">Send</string>
+    <string name="cancel">Cancel</string>
+    <string name="enter_email">Enter your email to receive a password reset link</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="email_empty_error">Please enter your email</string>
+</resources>

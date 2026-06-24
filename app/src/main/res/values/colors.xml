@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Violet Professional Palette -->
+    <color name="violet_bg">#F5F3FF</color>         <!-- Extremely light violet background -->
+    <color name="violet_primary">#4C1D95</color>    <!-- Deep rich violet for main titles -->
+    <color name="violet_secondary">#7C3AED</color>  <!-- Standard brand violet -->
+
+    <!-- Card States -->
+    <color name="violet_card_surface">#EDE9FE</color> <!-- Light violet for card background -->
+    <color name="violet_card_hover">#DDD6FE</color>   <!-- Slightly darker for hover/press -->
+    <color name="violet_card_stroke">#C4B5FD</color>  <!-- Border color -->
+
+    <!-- Text Colors -->
+    <color name="text_violet_deep">#2E1065</color>
+    <color name="text_violet_light">#6D28D9</color>
+</resources>
